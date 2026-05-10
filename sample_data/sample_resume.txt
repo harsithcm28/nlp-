@@ -1,0 +1,36 @@
+PROFESSIONAL SUMMARY
+Results-driven Software Engineer with 3 years of experience building scalable web applications and data pipelines. Proficient in Python, React, and cloud technologies. Passionate about clean code and collaborative problem-solving.
+
+SKILLS
+Python, JavaScript, React, Node.js, Django, Flask, SQL, PostgreSQL, MongoDB, Docker, AWS, Git, REST API, Agile, Scrum, Machine Learning, Pandas, NumPy, scikit-learn, Linux, Bash
+
+EDUCATION
+Bachelor of Technology in Computer Science
+XYZ University, 2021
+CGPA: 8.6 / 10
+
+EXPERIENCE
+Software Engineer — TechCorp Pvt. Ltd.  (Jan 2022 – Present)
+• Developed RESTful APIs using Django and Flask serving 50,000+ daily active users
+• Implemented CI/CD pipelines using GitHub Actions, reducing deployment time by 40%
+• Migrated monolithic application to microservices architecture on AWS ECS
+• Led a team of 3 junior developers and conducted weekly code reviews
+
+Software Engineering Intern — StartupXYZ  (Jun 2021 – Dec 2021)
+• Built React-based dashboard for real-time analytics visualization
+• Optimized PostgreSQL queries improving query performance by 35%
+• Collaborated with design team to implement responsive UI components
+
+PROJECTS
+Resume Smart Matcher (Personal Project)
+• NLP-powered tool to match resumes with job descriptions using TF-IDF and semantic similarity
+• Stack: Python, spaCy, scikit-learn, Streamlit, Plotly
+
+Stock Price Predictor (Academic Project)
+• LSTM model for time-series stock price prediction with 82% directional accuracy
+• Stack: Python, TensorFlow, Keras, Pandas, Matplotlib
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner (2023)
+Google Data Analytics Certificate – Coursera (2022)
+Python for Data Science – IBM on Coursera (2021)

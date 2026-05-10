@@ -1,0 +1,30 @@
+Senior Software Engineer – Backend & Cloud
+
+About the Role:
+We are looking for a talented Senior Software Engineer to join our growing engineering team. You will design, build, and maintain high-performance backend services and cloud infrastructure.
+
+Requirements:
+• 4+ years of professional software development experience
+• Strong proficiency in Python (Django / FastAPI / Flask)
+• Experience with RESTful API design and microservices architecture
+• Proficiency in SQL and NoSQL databases (PostgreSQL, MongoDB)
+• Hands-on experience with AWS (EC2, S3, Lambda, RDS) or Azure
+• Docker and Kubernetes for containerised deployments
+• CI/CD pipelines (GitHub Actions, Jenkins)
+• Strong understanding of Agile / Scrum methodology
+• Excellent communication and leadership skills
+
+Preferred Qualifications:
+• Experience with React or any modern frontend framework
+• Machine Learning model deployment experience (MLOps)
+• Kafka or event-driven architecture
+• Terraform for infrastructure-as-code
+• AWS Certified Developer or Solutions Architect certification
+
+Responsibilities:
+• Design and implement scalable backend services
+• Lead technical design discussions and code reviews
+• Mentor junior engineers and foster a collaborative culture
+• Collaborate with product managers and designers
+• Ensure 99.9% uptime SLA for production services
+• Drive DevOps best practices across the team
